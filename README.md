@@ -86,7 +86,11 @@ The Express backend must also be running for API requests to succeed.
 
 ## Screenshots
 
-*([Coming soon](link))*
+![Home](public/images/HOME_26-08-06.png)
+![League dropdown](public/images/LEAGUE_26-08-06.png)
+![Calendar](public/images/CALENDAR_26-08-06.png)
+![Results](public/images/RESULTS_26-08-06.png)
+![League dropdown](public/images/LEAGUE_26-08-06.png)
 
 ## Local Development
 
@@ -134,20 +138,22 @@ npm run dev
   - minor css overhaul for wireframe adjacent look, removing vite tamplate ; `index.css`, `App,css` `SearchForm.jsx`.
   - comment syntax fixed; `App.jsx`, `MatchList.jsx`.
   - both `lint` and `build` passing atp.
-  - [accessibility lighthouse screenshot](link).
+  - ![accessibility lighthouse screenshot](public/images/LIGHTHOUSE_26-08-06.png).
   - clean up.
 
 - **`filter`** branch created. (narrow (competition and date) results by team)
    - created reauable match function that makes searches case-insensitive; `matchIncludesTeam()`; `App.jsx`.
-   - created  `teamFilter` state, which remembers what thew user has typed; `App()`; `App.jsx`.
+   - created  `teamFilter` state, which remembers what the user has typed; `App()`; `App.jsx`.
    - created changeHandler `handleteamFilterChange()` that both, updates state and selects the first result; rather than showing non-relevant info on details panel; `App.jsx`.
    - reset the filter on new searches ; `handleSearch()`; `App.jsx`.
    - created `filteredMatches` to produce filtered array, separate from original `matches` array; `App.jsx`.
-   - added filter input fr user in the `return` statement; `App.jsx`.
+   - added filter input for user in the `return` statement; `App.jsx`.
    - passed filtered changes to `<MatchList>`; `App.jsx`.
-   - added `teamFilter` to props for `MatchList()` to use inside `emptyMessage()` and provide accurate message for ewmpty results; adding distinction between 'no matches returned fro api' and 'matches returned, but none matching filter'; `MatchList.jsx`.
+   - added `teamFilter` to props for `MatchList()` to use inside `emptyMessage()` and provide accurate message for empty results; adding distinction between 'no matches returned from api' and 'matches returned, but none matching filter'; `MatchList.jsx`.
    - added css styling; `.form-field` will handle label and input; `App.css`.
-   - [screenshots of feature](path)
+   - ![validname](public/images/validName_26-08-06 143237.png)
+   - ![inValid Name](public/images/invalidName_26-08-06 143250.png).
+
 
 - **`dataVal`** branch created.
    - created `/utils/` -> `formatMatchDateTime.js` for consisten local-time formatting, imported into `MatchList.jsx`.
@@ -155,7 +161,10 @@ npm run dev
       - \[Backend trims provider response into consistent matches object\].
       - \[utility takes timestamp from response and adapts to local (browser) date and time\].
       - \[components (details / list) display formatted value\].
-   - removed venue name and location from match list cards; easier to read / visually scan; `MatchList.jsx`
+   - removed venue name and location from match list cards; easier to read / visually scan; `MatchList.jsx`.
+
+- added images to use in README.
+
   <!-- ## If I Had More Time
 
   - -->
