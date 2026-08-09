@@ -1,3 +1,5 @@
+import formatMatchDateTime from "../utils/formatMatchDateTime.js";
+
 function MatchList({
   matches,
   teamFilter,
@@ -69,14 +71,8 @@ function MatchList({
               </div>
 
               <p>{match.displayStatus}</p>
-              <p>{match.date}</p>
-
-              {match.venue.name && (
-                <p>
-                  {match.venue.name}
-                  {match.venue.location && ` - ${match.venue.location}`}
-                </p>
-              )}
+              {/* card and details panel synched */}
+              <p>Your local time: {formatMatchDateTime(match)}</p>
 
               {/* Selecting match sends 'match' back to `App`;   setSelectedMatch` updates state */}
               <button

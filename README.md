@@ -149,6 +149,13 @@ npm run dev
    - added css styling; `.form-field` will handle label and input; `App.css`.
    - [screenshots of feature](path)
 
+- **`dataVal`** branch created.
+   - created `/utils/` -> `formatMatchDateTime.js` for consisten local-time formatting, imported into `MatchList.jsx`.
+   -  imported `formatMatchDateTime` and removed similar secs to msecs conversion block; `MatchDetails.jsx`.
+      - \[Backend trims provider response into consistent matches object\].
+      - \[utility takes timestamp from response and adapts to local (browser) date and time\].
+      - \[components (details / list) display formatted value\].
+   - removed venue name and location from match list cards; easier to read / visually scan; `MatchList.jsx`
   <!-- ## If I Had More Time
 
   - -->
