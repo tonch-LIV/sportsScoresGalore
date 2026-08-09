@@ -1,3 +1,5 @@
+import formatMatchDateTime from "../utils/formatMatchDateTime.js"
+
 function MatchDetails({ match }) {
   if (!match) {
     return (
@@ -7,10 +9,6 @@ function MatchDetails({ match }) {
       </section>
     )
   }
-
-  const formattedDate = match.timestamp
-    ? new Date(match.timestamp * 1000).toLocaleString()  // API uses seconds, JS millisecs
-    : match.date
 
   const hasScore = 
     match.score.home !== null && match.score.away !== null
@@ -27,7 +25,8 @@ function MatchDetails({ match }) {
         <p>{match.displayStatus}</p>
       )}
 
-      <p>Date and time: {formattedDate}</p>
+      {/* card and details panel synched */}
+      <p>Your local date and time: {formatMatchDateTime(match)}</p>
 
       <p>Venue: {match.venue.name || 'Venue not available'}</p>
 
