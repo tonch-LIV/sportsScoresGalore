@@ -91,6 +91,8 @@ The Express backend must also be running for API requests to succeed.
 ![Calendar](public/images/CALENDAR_26-08-06.png)
 ![Results](public/images/RESULTS_26-08-06.png)
 ![League dropdown](public/images/LEAGUE_26-08-06.png)
+![WRAP](public/images/WRAP_26-08-09.png)
+
 
 ## Local Development
 
@@ -151,8 +153,8 @@ npm run dev
    - passed filtered changes to `<MatchList>`; `App.jsx`.
    - added `teamFilter` to props for `MatchList()` to use inside `emptyMessage()` and provide accurate message for empty results; adding distinction between 'no matches returned from api' and 'matches returned, but none matching filter'; `MatchList.jsx`.
    - added css styling; `.form-field` will handle label and input; `App.css`.
-   - ![validname](public/images/validName_26-08-06 143237.png)
-   - ![inValid Name](public/images/invalidName_26-08-06 143250.png).
+   - ![validname](public/images/validName_26-08-06.png)
+   - ![inValid Name](public/images/invalidName_26-08-06.png).
 
 
 - **`dataVal`** branch created.
@@ -192,6 +194,9 @@ npm run dev
    - updated `MatchDetails.jsx` so backend can receive tokens and save a favorite under thecorrect user's identity.
    - updated `FavoritesPage.jsx` to incorporate removal of favorites.
    - added some minimal css.
+
+- README images
+
   ## If I Had More Time
 
   - adding more detailed info through LocationIQ API.
