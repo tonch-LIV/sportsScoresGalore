@@ -178,7 +178,12 @@ npm run dev
    - added styling for logged-in elements (picture, name, log-out button); `App.css`.
 
 - created `.env.example`.
-
+- **`routing`** branch created.
+   - installled `react-router-dom`.
+   - imported / implemented into `main.jsx`.
+   - created `/pages/SearchPages.jsx`.
+   - refactord `App.jsx` to vreate a shared application frame.
+   - imported `Route, Routes`; `App.jsx`.
   <!-- ## If I Had More Time
 
   - -->
