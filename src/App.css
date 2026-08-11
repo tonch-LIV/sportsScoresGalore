@@ -311,3 +311,75 @@ button:disabled {
   background-color: rgb(255 255 255 / 18%);
   border-color: rgb(255 255 255 / 55%);
 }
+
+/* Selected-match favorite controls */
+.favorite-actions {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+
+  border-top: 1px solid rgb(255 255 255 / 20%);
+}
+
+.favorite-actions h4 {
+  margin: 0 0 0.75rem;
+}
+
+.favorite-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.favorite-actions [role='status'],
+.favorite-actions [role='alert'] {
+  margin-bottom: 0;
+}
+
+/* Saved favorite teams */
+.favorites-page {
+  padding: 1.5rem;
+
+  background-color: rgb(19 9 55 / 55%);
+  border: 1px solid rgb(255 255 255 / 20%);
+  border-radius: 1rem;
+}
+
+.favorites-list {
+  display: grid;
+  gap: 0.75rem;
+
+  margin: 1rem 0 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.favorites-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  padding: 0.75rem;
+
+  background-color: rgb(255 255 255 / 8%);
+  border: 1px solid rgb(255 255 255 / 15%);
+  border-radius: 0.75rem;
+}
+
+.favorite-team-logo {
+  flex: 0 0 3rem;
+
+  width: 3rem;
+  height: 3rem;
+
+  object-fit: contain;
+}
+
+.favorite-team-name {
+  flex: 1;
+  font-weight: 700;
+}
+
+.favorites-list button {
+  flex: 0 0 auto;
+}

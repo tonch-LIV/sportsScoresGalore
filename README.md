@@ -187,6 +187,11 @@ npm run dev
    - created `Navigation.jsx`, `ProtectedRoute.jsx`; 
    - minimal css
 
+- **`favor`** branch created.
+   - updated `FavoritePages.jsx` to obtain access token.
+   - updated `MatchDetails.jsx` so backend can receive tokens and save a favorite under thecorrect user's identity.
+   - updated `FavoritesPage.jsx` to incorporate removal of favorites.
+   - added some minimal css.
   ## If I Had More Time
 
   - adding more detailed info through LocationIQ API.
