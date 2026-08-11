@@ -176,6 +176,9 @@ npm run dev
    - test broke, updated authorization settings in dashboard explicitly allowing React app too call upon API through logged-in user.
    - test successful; able to log in using google account, re-directed back to app, able to search, log out, and re-directed back to app.
    - added styling for logged-in elements (picture, name, log-out button); `App.css`.
+
+- created `.env.example`.
+
   <!-- ## If I Had More Time
 
   - -->
