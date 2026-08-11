@@ -239,3 +239,46 @@ button:disabled {
     height: 40px;
   }
 }
+
+/* Logged-in Auth0 account summary */
+.auth-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+
+  width: fit-content;
+  margin: 1rem auto 0;
+  padding: 0.5rem 0.75rem;
+
+  background-color: rgb(19 9 55 / 45%);
+  border: 1px solid rgb(255 255 255 / 20%);
+  border-radius: 999px;
+}
+
+.auth-controls p {
+  margin: 0;
+}
+
+.auth-controls .auth-avatar {
+  position: static;
+  inset: auto;
+
+  display: block;
+  flex: 0 0 2.75rem;
+
+  width: 2.75rem;
+  height: 2.75rem;
+  margin: 0;
+
+  object-fit: cover;
+  border: 2px solid rgb(255 255 255 / 70%);
+  border-radius: 50%;
+}
+
+.auth-controls button {
+  flex: 0 0 auto;
+  margin: 0;
+  white-space: nowrap;
+}
