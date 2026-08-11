@@ -195,7 +195,8 @@ npm run dev
    - updated `FavoritesPage.jsx` to incorporate removal of favorites.
    - added some minimal css.
 
-- README images
+- README images.
+- ![FINAL/PRESENTATION_ACCESSIBILITY](public/images/PRESENTATION.ACCESSIBILITY_26-08-11.png)
 
   ## If I Had More Time
 
