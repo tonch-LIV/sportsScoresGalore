@@ -184,6 +184,11 @@ npm run dev
    - created `/pages/SearchPages.jsx`.
    - refactord `App.jsx` to vreate a shared application frame.
    - imported `Route, Routes`; `App.jsx`.
-  <!-- ## If I Had More Time
+   - created `Navigation.jsx`, `ProtectedRoute.jsx`; 
+   - minimal css
 
-  - -->
+  ## If I Had More Time
+
+  - adding more detailed info through LocationIQ API.
+  - using Weatherbit API for predicted and current weather of match.
+  - researching API capabiblities for nearby events /restaurants.

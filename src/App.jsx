@@ -2,6 +2,9 @@ import { Route, Routes } from 'react-router-dom'
 
 import AuthControls from './components/AuthControls.jsx'
 import SearchPage from '/src/pages/SearchPage.jsx'
+import FavoritesPage from './pages/FavoritesPage.jsx'
+import Navigation from './components/Navigation.jsx'
+import ProtectedRoute from './components/ProtectedRoute.jsx'
 
 import './App.css'
 
@@ -15,10 +18,19 @@ function App() {
         </p>
 
         <AuthControls />
+        <Navigation />
       </header>
 
       <Routes>
         <Route path='/' element={<SearchPage />} />
+        <Route 
+          path='/favorites' 
+          element={
+            <ProtectedRoute>
+              <FavoritesPage />
+            </ProtectedRoute>
+          } 
+        />
       </Routes>
       
     </main>
