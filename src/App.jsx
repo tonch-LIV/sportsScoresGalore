@@ -4,6 +4,7 @@ import axios from 'axios';
 import SearchForm from './components/SearchForm.jsx';
 import MatchList from './components/MatchList.jsx';
 import MatchDetails from './components/MatchDetails.jsx';
+import AuthControls from './components/AuthControls.jsx';
 
 import './App.css';
 
@@ -91,6 +92,8 @@ function App() {
       <header className="app-header">
         <h1>Sports, Scores, Galore!</h1>
         <p>Search futbol fixtures and scores by competition and date.</p>
+
+        <AuthControls />
       </header>
 
       <SearchForm

@@ -165,6 +165,17 @@ npm run dev
 
 - added images to use in README.
 
+- **`authoriz`** branch created.
+   - installed and configured `@auth0/auth0-react` in terminal.
+   - created auth0 SPA and config'd URLs; ID's ***who*** is asking for permission.
+   - created auth0 API; ***where*** they want to access.
+      - access token is, well... as name implies; Express middleware checks token.
+   - added corresponding values; `.env`.
+   - added `Auth0Provider`; `main.jsx`.
+   - created `AuthControls.jsx` -> `/src/components/`; imported into `App.jsx`.
+   - test broke, updated authorization settings in dashboard explicitly allowing React app too call upon API through logged-in user.
+   - test successful; able to log in using google account, re-directed back to app, able to search, log out, and re-directed back to app.
+   - added styling for logged-in elements (picture, name, log-out button); `App.css`.
   <!-- ## If I Had More Time
 
   - -->
